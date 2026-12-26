@@ -16,9 +16,11 @@
   <meta property="og:title" content="Kristian Praizner — Personal Page">
   <meta property="og:description" content="Welcome to my corner of the web. Handmade, classic, and lightweight.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image"
-    content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Cdefs%3E%3ClinearGradient id='og' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f5f5f5'/%3E%3Cstop offset='0.45' stop-color='%23eeeeee'/%3E%3Cstop offset='1' stop-color='%23dddddd'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='630' fill='url(%23og)'/%3E%3Ctext x='80' y='380' font-size='140' font-family='Georgia,serif' fill='%23222222'%3EKP%3C/text%3E%3C/svg%3E">
+  <meta property="og:url" content="https://kristianpraizner.com/">
+  <meta property="og:image" content="https://kristianpraizner.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body>
@@ -33,8 +35,9 @@
 
     </header>
 
-    <marquee behavior="scroll" direction="left" scrollamount="4" class="ticker"><span class="blink">New:</span> Portfolio
-      site is live!</marquee>
+    <marquee behavior="scroll" direction="left" scrollamount="4" class="ticker"><span class="blink">New:</span> <a
+        href="https://huggingface.co/spaces/Kristian1/robot-dev" target="_blank" rel="noopener noreferrer">Robot-Dev — training
+        Nemotron to write robot controllers</a></marquee>
 
     <nav class="navbar">
       <a href="#about">About</a>
@@ -58,7 +61,8 @@
     <main>
       <section id="about" class="panel">
         <h2>About</h2>
-        <p>MIT AI & Decision Making graduate building AI systems, agent infrastructure, and applied ML products.</p>
+        <p>Founding engineer at UnitZero, building robotic systems and the AI agents that run them. MIT AI & Decision Making
+          graduate.</p>
         <blockquote>
           <p>∴⍑ᔑℸ ̣ ||𝙹⚍ ᓭᒷᒷꖌ ╎ᓭ ᓭᒷᒷꖌ╎リ⊣ ||𝙹⚍.</p>
         </blockquote>
@@ -74,8 +78,15 @@
         <h3 id="experience">Experience</h3>
         <ul class="timeline">
           <li>
-            <div class="period">2025 - Present</div>
-            <div class="role">Bitcoin Researcher — <span class="where">MIT DCI (Decentralized Currency Initiative)<img
+            <div class="period">2026 - Present</div>
+            <div class="role">Founding Engineer — <span class="where">UnitZero</span></div>
+            <div class="desc">Led on-site deployments of custom robotic systems at customer facilities. Built a Python
+              framework that lets AI agents inspect camera feeds, control robot arms, and write and test their own
+              programs.</div>
+          </li>
+          <li>
+            <div class="period">2025 - 2026</div>
+            <div class="role">Bitcoin Researcher — <span class="where">MIT DCI (Digital Currency Initiative)<img
                   class="company-logo" src="mit_logo_std_rgb_black.svg" alt="MIT logo" width="24" height="24"
                   loading="lazy" decoding="async"></span></div>
             <div class="desc">Built APIs for bitcoin hashrate monitoring and controlling. Developed a two-stage VCG
@@ -84,16 +95,16 @@
           <li>
             <div class="period">Summer 2025</div>
             <div class="role">Software Engineer — <span class="where">SINTEF<img class="company-logo"
-                  src="https://logo.clearbit.com/sintef.no?size=80" alt="SINTEF logo" loading="lazy" decoding="async"
-                  referrerpolicy="no-referrer" onerror="this.style.display='none'"></span></div>
+                  src="sintef_logo.png" alt="SINTEF logo" width="24" height="24"
+                  loading="lazy" decoding="async"></span></div>
             <div class="desc">Developed a software suite for near real-time drone sensor processing and visualizations
               for unexploded ordnance (UXO) detection.</div>
           </li>
           <li>
             <div class="period">Summer 2024</div>
             <div class="role">Researcher — <span class="where">CERN<img class="company-logo"
-                  src="https://logo.clearbit.com/cern.ch?size=80" alt="CERN logo" loading="lazy" decoding="async"
-                  referrerpolicy="no-referrer" onerror="this.style.display='none'"></span></div>
+                  src="cern_logo.png" alt="CERN logo" width="24" height="24"
+                  loading="lazy" decoding="async"></span></div>
             <div class="desc">Created high complexity simulations for W-boson mass measurements for the Future Circular
               Collider.</div>
           </li>
@@ -101,15 +112,24 @@
 
         <h3 id="projects">Personal Projects</h3>
         <div class="projects-grid">
+          <article class="project-card featured">
+            <h4>🦾 Robot-Dev</h4>
+            <p>Led a team that fine-tuned Nemotron 3.5 Lightning to write, test, and repair robot controllers. Its guarded
+              pass rate on six unseen simulated tasks rose from 22.2% to 83.3%. We also trained a vision policy in
+              simulation, then used it to control two real robot arms. Built for the White Circle Halo Competition.</p>
+            <div class="project-status">🟢 COMPLETE</div>
+            <div class="tags"><span>Nemotron</span><span>Robotics</span><span>Fine-tuning</span><span>DAgger</span></div>
+            <div class="actions">
+              <a class="button" href="https://huggingface.co/spaces/Kristian1/robot-dev">🔗 Report</a>
+              <a class="button" href="https://github.com/Krisp140/halo/tree/work/robotdev">📁 Code</a>
+            </div>
+          </article>
           <article class="project-card">
             <h4>🌐 AIA</h4>
             <p>AIA is a framework for building agentic infrastructure for the web4. Decentralized communication layer
               and consensus protocol for agents.</p>
             <div class="project-status">🟡 IN PROGRESS</div>
             <div class="tags"><span>libp2p</span><span>golang</span><span>ai</span><span>typescript</span></div>
-            <div class="actions">
-              <a class="button" href="https://aiainterface.com/">🔗 Live Site</a>
-            </div>
           </article>
           <article class="project-card">
             <h4>🔁 Recursive Language Models</h4>
@@ -156,7 +176,6 @@
             <div class="project-status">🟢 COMPLETE</div>
             <div class="tags"><span>Python</span><span>Scikit-learn</span></div>
             <div class="actions">
-              <a class="button" href="https://targetednakamoto.com">🔗 API</a>
               <a class="button" href="https://github.com/Krisp140/TargetedNakomoto">📁 Code</a>
               <a class="button" href="https://arxiv.org/abs/2405.15089">📄 Paper</a>
             </div>
@@ -389,12 +408,12 @@
           <tbody>
             <tr>
               <td>100m</td>
-              <td>10:97</td>
+              <td>10.97</td>
               <td>2026</td>
             </tr>
             <tr>
               <td>200m</td>
-              <td>21:90</td>
+              <td>21.90</td>
               <td>2025</td>
             </tr>
             <tr>
@@ -526,28 +545,16 @@
     <section class="panel retro-links">
       <p><strong>Cool Links & Neighbors</strong></p>
       <div class="link-exchange">
-        <a href="https://hacker-news.firebaseapp.com/" title="Hacker News">📰 Hacker News</a> |
+        <a href="https://news.ycombinator.com/" title="Hacker News">📰 Hacker News</a> |
         <a href="https://lobste.rs/" title="Lobsters">🦞 Lobsters</a> |
-        <a href="https://news.ycombinator.com/" title="YC News">⚡ YC News</a> |
         <a href="https://old.reddit.com/" title="Old Reddit">🗣️ Old Reddit</a>
       </div>
       <div class="web88x31" style="margin-top: 8px;">
-        <img
-          src="data:image/gif;base64,R0lGODlhWAAfAPcAAAAAAP///wAAAP8A/wD/AP//AAAA//8AAP8A/wD/AP//AAAA/xERESIiIjMzM0REVFVVVWZmZnd3d4iIiJmZmqqqqru7u8zMzN3d3e7u7v///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAP8ALAAAAABYAB8AAAj/AP8JHEiwoMGDCBMqXMiwocOHECNKnEixosWLGDNq3Mixo8ePIEOKHEmypMmTKFOqXMmypcuXMGPKnEmzps2bOHPq3Mqzp8+fQIMKHUq0qNGjSJMqXcq0qdOnUKNKnUq1qtWrWLNq3cq1q9evYMOKHUu2rNmzaNOqXcu2rdu3cOPKnUu3rt27ePPq3cu3r9+/gAMLHky4sOHDiBMrXsy4sePHkCNLnky5suXLmDNr3sy5s+fPoEOLHk26tOnTqFOrXs26tevXsGPLnk27tu3buHPr3s27t+/fwIMLH068uPHjyJMrX868ufPn0KNLn069uvXr2LNr3869u/fv4MOLH0++vPnz6NOrX8++vfv38OPLn0+/vv37+PPr38+/v///AAYo4IAEFmjggQgmqOCCDDbo4IMQRijhhBRWaOGFGGao4YYcdujhhyCGKOKIJJZo4okopqjiiiy26OKLMMYo44w01mjjjTjmqOOOPPbo449ABinkkEQWaeSRSCap5JJMNunkk1BGKeWUVFZp5ZVYZqnlllx26eWXYIYp5phklmnmmWimqeaabLbp5ptwxinnnHTWaeedeOap55589unnn4AGKuighBZq6KGIJqrooow26uijkEYq6aSUVmrppZhmqummnHbq6aeghirqqKSWauqpqKaq6qqsturqq7DGKuustNZq66245qrrrrz26uuvwAYr7LDEFmvsscgmq+yyzDbr7LPQRivttNRWa+212Gar7bbcduvtt+CGK+645JZr7rnopqvuuuy26+678MYr77z01mvvvfjmq+++/Pbr778AByzwwAQXbPDBCCes8MIMN+zwwxBHLPHEFFds8cUYZ6zxxhx37PHHIIcs8sgkl2zyySinrPLKLLfs8sswxyzzzDTXbPPNOOes8848t+zzzz4HLfTQRBdt9NFIJ6300kw37fTTUEct9dRUV2311VhnrfXWXHft9ddghy322GSXbfbZaKet9tpst+3223DHLffcdNdt99145633"
-          width="88" height="31" alt="Made with Notepad" style="image-rendering: pixelated;" title="Made with Notepad">
-        <img
-          src="data:image/gif;base64,R0lGODlhWAAfAPAAAAMzM////yH5BAEAAAIALAAAAABYAChEaWQgeW91IGFjdHVhbGx5IGRlY29kZSB0aGlzPyEAAAMzM////yH5BAEAAAIALAAAAABYAChEaWQgeW91IGFjdHVhbGx5IGRlY29kZSB0aGlzPyEAAAMzM////yH5BAEAAAIALAAAAABYAChEaWQgeW91IGFjdHVhbGx5IGRlY29kZSB0aGlzPyEAAAMzM////yH5BAEAAAIALAAAAABYAChEaWQgeW91IGFjdHVhbGx5IGRlY29kZSB0aGlzPyEAAA=="
-          width="88" height="31" alt="Valid HTML"
-          style="image-rendering: pixelated; background: #2e7d32; color: white; padding: 2px;" title="Valid HTML 4.01">
+        <img src="badges/notepad.svg" width="88" height="31" alt="Made with Notepad" title="Made with Notepad">
+        <img src="badges/valid-html.svg" width="88" height="31" alt="Valid HTML" title="Valid HTML 4.01">
         <br style="margin: 4px 0;">
-        <img src="data:image/gif;base64,R0lGODlhWAAfAMQAAP8A/wAAAAAAf38AAP8AAMDAwICAgP///wAAAAEBAAEBAQE=" width="88"
-          height="31" alt="Best viewed with Netscape"
-          style="image-rendering: pixelated; background: linear-gradient(45deg, #000080, #4169e1); color: white; text-align: center; line-height: 31px; font-family: Arial, sans-serif; font-size: 10px; font-weight: bold;"
-          title="Best viewed with Netscape Navigator">
-        <img src="data:image/gif;base64,R0lGODlhWAAfAOMAAP8AAP8A/wAA/wAAAAAAf38AAMDAwICAgP///wAAAAEBAAEBAQE=" width="88"
-          height="31" alt="No Frames"
-          style="image-rendering: pixelated; background: #ff6600; color: white; text-align: center; line-height: 31px; font-family: Arial, sans-serif; font-size: 10px; font-weight: bold;"
-          title="This site doesn't use frames">
+        <img src="badges/netscape.svg" width="88" height="31" alt="Best viewed with Netscape" title="Best viewed with Netscape Navigator">
+        <img src="badges/no-frames.svg" width="88" height="31" alt="No Frames" title="This site doesn't use frames">
       </div>
       <p>
         Link exchange available • Email for reciprocal links

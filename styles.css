@@ -204,6 +204,9 @@ blockquote {
   height: 100%;
 }
 
+/* Spans the full row so the lead project stands out */
+.project-card.featured { grid-column: 1 / -1; }
+
 .project-card::before {
   content: "";
   position: absolute;

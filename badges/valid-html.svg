@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
+  <!-- RGlkIHlvdSBhY3R1YWxseSBkZWNvZGUgdGhpcz8h -->
+  <rect width="88" height="31" fill="#2e7d32"/>
+  <path d="M0 31V0h88l-1 1H1v29z" fill="#81c784"/><path d="M88 0v31H0l1-1h86V1z" fill="#1b4d1e"/>
+  <rect x="5" y="6" width="19" height="19" fill="#fff"/><path d="M9 15.500l4 4.500 7-10" fill="none" stroke="#2e7d32" stroke-width="3"/>
+  <g font-family="Verdana,Geneva,sans-serif" fill="#fff"><text x="29" y="13" font-size="8.500">VALID</text><text x="29" y="24" font-size="9" font-weight="bold">HTML 4.01</text></g>
+</svg>
